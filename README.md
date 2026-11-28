@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1358-number-of-substrings-containing-all-three-characters](https://github.com/shreyajaiswal862004/DSA/tree/master/1358-number-of-substrings-containing-all-three-characters) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shreyajaiswal862004/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/shreyajaiswal862004/DSA/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [1711-count-good-meals](https://github.com/shreyajaiswal862004/DSA/tree/main/1711-count-good-meals/) | Medium |
 | [1781-sum-of-beauty-of-all-substrings](https://github.com/shreyajaiswal862004/DSA/tree/master/1781-sum-of-beauty-of-all-substrings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shreyajaiswal862004/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 | [1876-substrings-of-size-three-with-distinct-characters](https://github.com/shreyajaiswal862004/DSA/tree/master/1876-substrings-of-size-three-with-distinct-characters) |
@@ -186,6 +187,7 @@ A collection of LeetCode questions to ace the coding interview!
 | [1482-minimum-number-of-days-to-make-m-bouquets](https://github.com/shreyajaiswal862004/DSA/tree/master/1482-minimum-number-of-days-to-make-m-bouquets) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/shreyajaiswal862004/DSA/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/shreyajaiswal862004/DSA/tree/main/1679-max-number-of-k-sum-pairs/) | Medium |
+| [1711-count-good-meals](https://github.com/shreyajaiswal862004/DSA/tree/main/1711-count-good-meals/) | Medium |
 | [1749-maximum-absolute-sum-of-any-subarray](https://github.com/shreyajaiswal862004/DSA/tree/main/1749-maximum-absolute-sum-of-any-subarray/) | Medium |
 | [1752-check-if-array-is-sorted-and-rotated](https://github.com/shreyajaiswal862004/DSA/tree/master/1752-check-if-array-is-sorted-and-rotated) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/shreyajaiswal862004/DSA/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
