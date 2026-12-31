@@ -1,27 +1,19 @@
 class Solution {
 public:
     int reverse(int x) {
-        int sign=1;
-        long long digit=0;
-        long long num=x;
-        if(num<0){
-            sign=-1;
-            num=-num;
+        int sign=0;
+
+        int digit=0;
+        while(x){
+            int  num=x%10;
+
+            if(digit>INT_MAX/10 || (digit==INT_MAX && num>7)) return 0;
+            if(digit<INT_MIN/10 || (digit==INT_MIN && num<-8)) return 0;
+            
+            digit=digit*10+num;
+            x=x/10;
         }
-        else{
-            sign=1;
-        }
-        while(num){
-            int a = num%10;
-            digit=digit*10+a;
-            if(sign*digit<=INT_MIN) return 0;
-            if(sign*digit>=INT_MAX) return 0;
-            num=num/10;
-        }
-        return (int)sign*digit;
+
+        return digit;
     }
 };
-
-// Synced seamlessly with LeetHub Pro
-// Pro features: https://bit.ly/leethubpro | Free version: https://bit.ly/leethubv4
-// Get it here: https://chromewebstore.google.com/detail/bcilpkkbokcopmabingnndookdogmbna
